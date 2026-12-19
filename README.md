@@ -28,12 +28,12 @@ Java 8 or higher
 A terminal/console that supports ASCII display
 
 🛠️ Project Structure
+
 BaseballAsciiJava/
 ├── Main.java
 ├── GameEngine.java
 ├── Player.java
 └── README.md
-> (Customize the file list above to match your actual project layout.)
 
 ✨ Future Ideas
 Multiplayer mode via shared terminal session
@@ -43,4 +43,4 @@ Sound effects using system beeps
 More detailed ASCII animations
 
 ⚾ Credits
-Created with coffee and keystrokes by [Your Name].
+Created with coffee and keystrokes by Carlitos el rapidito.

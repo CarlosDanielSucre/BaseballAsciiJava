@@ -30,10 +30,10 @@ A terminal/console that supports ASCII display
 🛠️ Project Structure
 
 BaseballAsciiJava/  
-  ├── Main.java
-  ├── GameEngine.java
-  ├── Player.java
-  └── README.md
+  ├── Main.java  
+  ├── GameEngine.java  
+  ├── Player.java  
+  └── README.md  
 
 ✨ Future Ideas
 Multiplayer mode via shared terminal session
